@@ -1,0 +1,20 @@
+# Core ML / Embeddings (CPU-compatible, verified for Windows & Python 3.11+)
+torch>=2.2.0
+transformers>=4.40.0
+faiss-cpu>=1.8.0
+
+# Image processing & Computer Vision
+pillow>=10.3.0
+opencv-python-headless>=4.9.0.80
+
+# Data & Numerical
+numpy>=1.26.4
+pandas>=2.2.0
+
+# UI & Visualization
+streamlit>=1.35.0
+plotly>=5.20.0
+
+# Dataset download & Testing
+requests>=2.31.0
+pytest>=8.0.0
