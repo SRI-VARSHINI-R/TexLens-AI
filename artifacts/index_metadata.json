@@ -1,0 +1,16 @@
+{
+  "model_id": "openai/clip-vit-base-patch32",
+  "embedding_dimension": 512,
+  "indexed_image_count": 800,
+  "dataset_fingerprint": "d7c85d9ac95652f2e43a4a635e10e8b48e4b49a6f8c3b2e79b0b2120611815a4",
+  "index_type": "IndexFlatIP",
+  "build_timestamp": "2026-12-25T13:50:45.951088+00:00",
+  "color_features": {
+    "color_space": "HSV",
+    "hue_bins": 16,
+    "sat_bins": 16,
+    "feature_dim": 256,
+    "normalization": "L1",
+    "similarity_metric": "histogram_intersection"
+  }
+}

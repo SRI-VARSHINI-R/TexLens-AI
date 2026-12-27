@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40" role="img" aria-label="TexLens AI logo">
+  <rect x="1" y="1" width="38" height="38" rx="9" fill="#0B1120" stroke="#14B8A6" stroke-width="1.5"/>
+  <!-- Woven textile warp & weft grid inside lens -->
+  <g stroke-linecap="round" stroke-width="2">
+    <line x1="12" y1="14" x2="26" y2="14" stroke="#14B8A6"/>
+    <line x1="12" y1="20" x2="26" y2="20" stroke="#94A3B8" stroke-opacity="0.65"/>
+    <line x1="12" y1="26" x2="26" y2="26" stroke="#14B8A6"/>
+    <line x1="15" y1="11" x2="15" y2="29" stroke="#F8FAFC" stroke-opacity="0.9"/>
+    <line x1="21" y1="11" x2="21" y2="29" stroke="#14B8A6" stroke-opacity="0.85"/>
+  </g>
+  <!-- Subtle lens ring + handle -->
+  <circle cx="19" cy="20" r="10.5" fill="none" stroke="#14B8A6" stroke-width="1.5"/>
+  <line x1="27" y1="28" x2="32.5" y2="33.5" stroke="#14B8A6" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
